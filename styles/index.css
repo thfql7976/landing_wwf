@@ -59,3 +59,86 @@
 }
 #wrap .intro .container .btn_g .sponser_btn {}
 #wrap .intro .container .btn_g .sponser_qna_btn {}
+/* =====================================================2행 퀴즈*/
+#wrap .quiz {
+    background-image: url(../images/quiz_bg.png);
+    /* 반응형 큰 배경이미지 사용 시 권정 속성:값;(배경크기, 배경위치) */
+    background-size:cover;
+    background-position:center top;
+    padding: 40px 15px;
+}
+#wrap .quiz .container {}
+/* =====================================================2행 2-1 퀴즈*/
+#wrap .quiz .container #quiz_frm {}
+#wrap .quiz .container #quiz_frm > * {margin-bottom: 15px;}
+#wrap .quiz .container #quiz_frm * {color: var(--color-light);}
+#wrap .quiz .container #quiz_frm h2 {font-size: var(--m-font-size-lg);}
+#wrap .quiz .container #quiz_frm h3 {font-size: var(--m-font-size-base);}
+#wrap .quiz .container #quiz_frm .quiz_list {}
+#wrap .quiz .container #quiz_frm .quiz_list li {margin-bottom: 8px;}
+#wrap .quiz .container #quiz_frm .quiz_list li:nth-child(4) {margin: 0;}
+#wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g] {display:none ;}
+/* =================================================input 체크상태에 따른 이미지 변경 */
+#wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g]:checked + label {
+    background-image: url(../images/on.png);
+}
+#wrap .quiz .container #quiz_frm .quiz_list li label {
+    background-image: url(../images/off.png);
+    background-repeat: no-repeat;
+    background-size: 24px;
+    font-size: var(--font-size-base);
+    padding-left: 35px;
+    line-height: 1.6; display: block;
+}               
+#wrap .quiz .container #quiz_frm p {}
+#wrap .quiz .container #quiz_frm p #quiz_btn {
+    background-color:var(--color-primary);
+    border-radius: 30px;
+    width: 100%; height: 52px;
+    font-size: var(--m-font-size-sm);
+}
+/* =====================================================2행 2-2 현황*/
+#wrap .quiz .container .quiz_status {}
+#wrap .quiz .container .quiz_status .situation {
+    border-radius: 30px;
+    overflow: hidden;
+    text-align: center ;
+}
+#wrap .quiz .container .quiz_status .situation dt {
+    background-color: #ABED83;
+    font-size: var(--m-font-size-sm);
+    height: 39px;
+}
+#wrap .quiz .container .quiz_status .situation dd {
+    background-color: #D0EEC2;
+    font-size: var(--m-font-size-lg);
+    padding: 50px 0;
+}
+#wrap .quiz .container .quiz_status .situation dd em {}
+#wrap .quiz .container .quiz_status .update {
+    color: var(--color-light);
+    font-size: var(--m-font-size-base);
+    text-align: right;
+    margin: 15px;
+}
+/* ========================================2행 퀴즈 오답박스 */
+#wrap .quiz .answer_popup_bg {
+    position:fixed ;
+    left: 0; top: 0;
+    width:100% ; height:100% ;
+    background-color:rgba(0,0,0,0.5) ; z-index: 999; 
+}
+#wrap .quiz .answer_popup_bg .answer_box {
+    background-color:var(--color-light);
+    width: 280px; height: 150px;
+    position: relative; /* 기준 */
+}
+#wrap .quiz .answer_popup_bg .answer_box #answer_close_btn {
+    position:absolute; top: 7px; right: 6px;
+}
+#wrap .quiz .answer_popup_bg .answer_box #answer_close_btn img {}
+#wrap .quiz .answer_popup_bg .answer_box h2 {font-size:var(--m-font-size-base)}
+#wrap .quiz .answer_popup_bg .answer_box p {
+    font-size: var(--m-font-size-sm);
+    text-align: center;
+}
