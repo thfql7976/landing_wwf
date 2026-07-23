@@ -32,12 +32,6 @@
         border-radius: 30px;
         padding: 0;
     }
-    #wrap .intro .container .btn_g a::after { width: 14px; height: 28px;}
-    #wrap .intro .container .btn_g .sponser_btn {padding: 12px 40px; border-radius: 24px;}
-    #wrap .intro .container .btn_g .sponser_qna_btn {
-        padding: 4px 16px; border-radius: 20px;
-        position: absolute; right:0; bottom: 0;
-    }
     /* ====================================================2행 시작(태블릿 시작) */
     #wrap .quiz {padding: 40px 60px;}
     #wrap .quiz .container {
@@ -64,9 +58,16 @@
     #wrap .quiz .container .quiz_status .situation dt {font-size: var(--t-ont-size-sm);}
     #wrap .quiz .container .quiz_status .situation dd {font-size: var(--t-font-size-lg);}
     #wrap .quiz .container .quiz_status .situation dd em {}
-    #wrap .quiz .container .quiz_status .update {
-}
-    /* ====================================================2행 시작(태블릿 종료) */
+    #wrap .quiz .container .quiz_status .update {}
+    /* ====================================================2행 퀴즈(태블릿 종료) */
+    /* ====================================================3행 비디오 */
+    #wrap .video_bg {}
+    #wrap .video_bg .container {gap: 25px; padding: 150px 15px;}
+    #wrap .video_bg .container h1 {
+        font-size: var(--t-font-size-lg);}
+    #wrap .video_bg .container .video {}
+    #wrap .video_bg .container .video iframe {}
+    #wrap .video_bg .container .sponser_btn { font-size: var(--t-font-size-sm);}
 } /* e:min760 */ 
 /* ====================================태블릿->데스크탑 */
 @media screen and (min-width: 1120px) {/* 1120이상일때 */
@@ -111,3 +112,12 @@
     #wrap .quiz .container .quiz_status .situation dd em {}
     #wrap .quiz .container .quiz_status .update {}
 }/* e:min 1120 */
+#wrap .video_bg {}
+#wrap .video_bg .container {}
+#wrap .video_bg .container h1 {
+    font-size: var(--d-font-size-base);}
+#wrap .video_bg .container .video {}
+#wrap .video_bg .container .video iframe {}
+#wrap .video_bg .container .sponser_btn { 
+    font-size: var(--d-font-size-lg);
+}

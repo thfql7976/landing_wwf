@@ -35,11 +35,41 @@
     --icon-md:14px;
     --icon-lg:24px;
     --icon-xl:48px;
-
-
 }/* e:root */
 
 /* 공통 디자인 Class */
+/* ======================================공통 후원/질문버튼(모바일) */
+.sponser__btn,
+.sponser_qna_btn {
+    background-color: var(--color-primary);
+    padding: 4px 16px;
+    color: var(--color-light);
+    border-radius: 20px;
+    display: block;
+}
+.sponser__btn::after
+.sponser_qna_btn::after {
+    /* 화살표 SVG 연결 */
+    background-image: url(../images/arrow.svg);
+    /* background-repeat: no-repeat; */
+    /* background-position: 95%  center; */
+    background-size: 100%;
+    filter: invert(1);
+    content: '';
+    display: block ; width: 6px; height: 12px;
+}
+/* ================================공통 후원/ 질문버튼(태블릿) */
+
+@media  screen and (min-width:760px) {
+    .sponser__btn, .sponser_qna_btn {padding: 0; border-radius:0;}
+    .sponser_qna_btn::after, .sponser_qna_btn::after {width: 8px; height: 16px;}
+    #wrap .intro .container .btn_g a::after { width: 14px; height: 28px;}
+    #wrap .intro .container .btn_g .sponser_btn {padding: 12px 40px; border-radius: 24px;}
+    #wrap .intro .container .btn_g .sponser_qna_btn {
+        padding: 4px 16px; border-radius: 20px;
+        position: absolute; right:0; bottom: 0;
+    }
+}
 .flex-row-center {
     display:flex; flex-flow:row nowrap;
     justify-content: center; align-items:center;
